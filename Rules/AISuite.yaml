@@ -339,5 +339,18 @@ payload:
   # > docker
   - DOMAIN-SUFFIX,docker.io
   - DOMAIN-SUFFIX,augmunt.com
+  
+    # Antigravity 核心
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  # OAuth / 账号
+  - DOMAIN,oauth2.googleapis.com
+  - DOMAIN,accounts.google.com
+  # Google 同出口
+  - DOMAIN-SUFFIX,googleapis.com
+  - DOMAIN-SUFFIX,google.com
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,googleusercontent.com
   # > vps for ai
   - IP-CIDR,154.9.234.74/32
