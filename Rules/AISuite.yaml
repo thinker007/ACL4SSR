@@ -2,7 +2,6 @@ payload:
   # > ChatGPT
   - DOMAIN-SUFFIX,vimeocdn.com
   - DOMAIN-SUFFIX,blob.core.windows.net
-  - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,azurefd.net
   - DOMAIN-SUFFIX,azureedge.net
   - DOMAIN-SUFFIX,cdn.cloudflare.net
@@ -347,10 +346,6 @@ payload:
   # OAuth / 账号
   - DOMAIN,oauth2.googleapis.com
   - DOMAIN,accounts.google.com
-  # Google 同出口
-  - DOMAIN-SUFFIX,googleapis.com
-  - DOMAIN-SUFFIX,google.com
-  - DOMAIN-SUFFIX,gstatic.com
-  - DOMAIN-SUFFIX,googleusercontent.com
+
   # > vps for ai
   - IP-CIDR,154.9.234.74/32
